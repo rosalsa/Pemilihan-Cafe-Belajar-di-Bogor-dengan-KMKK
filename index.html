@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KMKK · Cari Cafe Belajar Idealmu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500&family=DM+Mono:wght@400;500&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="steam-line"></div>
+
+<header>
+    <div class="brand">KMKK <span>· studio</span></div>
+    <div class="meta">Rekomendasi Cafe · Bogor</div>
+</header>
+
+<section class="hero" style="border-top:none;">
+    <div>
+        <div class="eyebrow">Sistem Rekomendasi Cafe</div>
+        <h1>Cafe mana<br>yang paling cocok<br>buat <em>kamu?</em></h1>
+    </div>
+    <p class="lede">
+        Atur seberapa penting tiap kriteria menurutmu, lalu sistem akan menghitung pakai
+        <strong>Model KMKK</strong> dan kasih rekomendasi cafe terbaik dari empat pilihan
+        di sekitar Bogor.
+    </p>
+</section>
+
+<section>
+    <div class="section-num">§ 01</div>
+    <h2>Empat <em>cafe</em> yang dipertimbangkan.</h2>
+    <p class="section-desc">Data dirangkum dari ulasan pengunjung dan profil masing-masing cafe.</p>
+
+    <div class="cafe-grid">
+        <div class="cafe-card">
+            <div class="cafe-name">Kopi Nako</div>
+            <div class="cafe-loc">Bogor · Jl. Pajajaran</div>
+            <div class="cafe-desc">Cafe kekinian dengan konsep semi-outdoor dan desain industrial. Estetik, banyak cahaya alami, WiFi cepat, banyak stop kontak. Sering ramai, terutama akhir pekan.</div>
+        </div>
+        <div class="cafe-card">
+            <div class="cafe-name">Kopi Sobat</div>
+            <div class="cafe-loc">Tegallega · dekat Unpak</div>
+            <div class="cafe-desc">Sub-brand Kopi Nako dengan tagline "ramah kantong". Area luas dan teduh karena banyak pohon, dominan outdoor. Harga menu mulai 12rb-an. Cocok buat nugas bareng.</div>
+        </div>
+        <div class="cafe-card">
+            <div class="cafe-name">Rain District</div>
+            <div class="cafe-loc">Tegallega · dekat Unpak</div>
+            <div class="cafe-desc">Coffeeshop hits dua lantai. Outdoor beratap dengan stop kontak di tiap meja. Harga mulai 12rb. Menu signature Chicken Nashville. Sering padat saat jam sibuk.</div>
+        </div>
+        <div class="cafe-card">
+            <div class="cafe-name">Cahaya Abadi</div>
+            <div class="cafe-loc">Baranangsiang · Pakuan</div>
+            <div class="cafe-desc">Warkop konsep next level dengan vibes klasik tahun 90-an. Harga termurah mulai 10rb-an. Ada photo booth dan game card. Suasana ramai dan ramah.</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="section-num">§ 02</div>
+    <h2>Atur <em>preferensimu.</em></h2>
+    <p class="section-desc">Geser slider untuk tiap kriteria, dari "ga penting" sampai "sangat penting". Skala 1–5.</p>
+
+    <div class="form-block">
+        <div class="slider-group">
+            <div class="slider-label">
+                <div class="slider-name">Kecepatan WiFi <span>benefit</span></div>
+                <div class="slider-value" id="v0">3 — Cukup penting</div>
+            </div>
+            <div class="slider-hint">Seberapa penting WiFi yang cepat dan stabil buatmu?</div>
+            <input type="range" min="1" max="5" value="3" class="slider" data-idx="0">
+        </div>
+
+        <div class="slider-group">
+            <div class="slider-label">
+                <div class="slider-name">Kenyamanan Tempat <span>benefit</span></div>
+                <div class="slider-value" id="v1">3 — Cukup penting</div>
+            </div>
+            <div class="slider-hint">Kursi empuk, AC, suhu pas, ruangan nggak sumpek.</div>
+            <input type="range" min="1" max="5" value="3" class="slider" data-idx="1">
+        </div>
+
+        <div class="slider-group">
+            <div class="slider-label">
+                <div class="slider-name">Harga Menu <span>cost — makin murah makin baik</span></div>
+                <div class="slider-value" id="v2">3 — Cukup penting</div>
+            </div>
+            <div class="slider-hint">Kalau harga termasuk faktor utama buatmu, geser ke kanan.</div>
+            <input type="range" min="1" max="5" value="3" class="slider" data-idx="2">
+        </div>
+
+        <div class="slider-group">
+            <div class="slider-label">
+                <div class="slider-name">Ketenangan <span>benefit</span></div>
+                <div class="slider-value" id="v3">3 — Cukup penting</div>
+            </div>
+            <div class="slider-hint">Buat fokus baca atau ngerjain tugas berat, butuh suasana tenang.</div>
+            <input type="range" min="1" max="5" value="3" class="slider" data-idx="3">
+        </div>
+
+        <div class="slider-group">
+            <div class="slider-label">
+                <div class="slider-name">Stop Kontak <span>benefit</span></div>
+                <div class="slider-value" id="v4">3 — Cukup penting</div>
+            </div>
+            <div class="slider-hint">Penting banget buat yang bawa laptop dan harus ngecas.</div>
+            <input type="range" min="1" max="5" value="3" class="slider" data-idx="4">
+        </div>
+
+        <div class="btn-row">
+            <button class="btn" id="btn-hitung">Cari Rekomendasi</button>
+            <button class="btn btn-secondary" id="btn-reset">Reset</button>
+        </div>
+    </div>
+</section>
+
+<section id="hasil">
+    <div class="section-num">§ 03</div>
+    <h2>Rekomendasi <em>untukmu.</em></h2>
+    <p class="section-desc">Skor dihitung berdasarkan preferensimu dan profil tiap cafe, menggunakan agregasi multi-pakar.</p>
+
+    <div class="ranking" id="ranking-list"></div>
+    <div class="conclusion" id="conclusion-box"></div>
+
+    <details class="analisis-detail">
+        <summary>Lihat detail perhitungan KMKK ⤵</summary>
+        <div id="detail-content"></div>
+    </details>
+</section>
+
+<footer>
+    <span>Model KMKK · Pemilihan Cafe Belajar Bogor</span>
+    <span>065123020 - 065123028 - 065123096</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
